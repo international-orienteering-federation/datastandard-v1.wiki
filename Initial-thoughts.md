@@ -1,3 +1,5 @@
+> ⚠️ **WARNING:** this page refers to an outdated version of the data standard.
+
 Author: Ian Watson, GBR. Originally hosted on [http://www2.cs.man.ac.uk/~watson/IOFstand/new/](https://web.archive.org/web/20111204214508/http://www2.cs.man.ac.uk/~watson/IOFstand/new/)
 
 ## XML DTDs for IOF Standard Format Attributes
