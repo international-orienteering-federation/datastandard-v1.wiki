@@ -35,8 +35,6 @@ The major tasks for this project is
 * Inform the world wide orienteering society and take care of comments and suggestions
 
 
-*IOF Technology Development Committee*
-
-*Orienteering Interface Standards Project*
-
-*Stefan Nordmark*
+*IOF Technology Development Committee  
+Orienteering Interface Standards Project  
+Stefan Nordmark*
