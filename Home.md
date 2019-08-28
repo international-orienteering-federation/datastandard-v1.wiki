@@ -18,4 +18,4 @@
 
 ### Next
 
-* [Data standard v2 wiki](https://github.com/international-orienteering-federation/datastandard-v2/)
+* [Data standard v2](https://github.com/international-orienteering-federation/datastandard-v2/) / [wiki](https://github.com/international-orienteering-federation/datastandard-v2/wiki)
