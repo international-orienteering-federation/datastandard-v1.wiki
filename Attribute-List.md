@@ -1,4 +1,4 @@
-> ⚠️ **WARNING:** this page refers to an outdated version of the data standard. [Find here](https://github.com/international-orienteering-federation/datastandard-v3) the latest version
+> ⚠️ **WARNING:** this page refers to an outdated version of the data standard.
 
 ## Competitor
 | ATTRIBUTE NAME | DATA TYPE | DESCRIPTION |
