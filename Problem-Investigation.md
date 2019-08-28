@@ -1,4 +1,4 @@
-> ⚠️ **WARNING:** this page refers to an outdated version of the data standard. [Find here](https://github.com/international-orienteering-federation/datastandard-v3) the latest version
+*26th September 1999*
 
 This is a summary of the problems that have been discussed in the IOF standard interface project since meeting in Oslo October 1998. It is not easy to do a summary from all messages that we have received from both participants in project and other. In some cases we only give our conclusions just for trigging a new discussion.
 
